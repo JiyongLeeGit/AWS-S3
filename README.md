@@ -15,4 +15,4 @@
 	- you would see "aws-cli/2.44.2 Python/3.14.10 Windows/11 exe/AMD64"
 	
 ## Step 2. Save your access key & secret key
-- Run this command: `aws configure --profile landslide`
+- Run this command: `aws configure --profile [your profile name]`
