@@ -15,5 +15,13 @@
 	- you would see "aws-cli/2.44.2 Python/3.14.10 Windows/11 exe/AMD64"
 	
 ## Step 2. Save your access key & secret key
-- Run this command: `aws configure --profile [your profile name]`
-	- You will be prompted to provide 
+- Run this command on your PowerShell: `aws configure --profile landslide`
+- You will be prompted to provide
+	- AWS Access Key ID
+	- AWS Secret Access Key
+ 	- Default region name: us-east-1
+ 	- Default region name: json
+ 	- Configure AWS skills and the AWS MCP server for your AI coding agent(s)? n
+
+## Step 3. Set your S3 endpoint
+- Run this command on your PowerShell: `aws configure set endpoint_url https://vast01-ornl-or.vast01.ornl.gov --profile landslide`
