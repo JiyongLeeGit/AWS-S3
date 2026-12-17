@@ -16,3 +16,4 @@
 	
 ## Step 2. Save your access key & secret key
 - Run this command: `aws configure --profile [your profile name]`
+	- You will be prompted to provide 
