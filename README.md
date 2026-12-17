@@ -28,4 +28,4 @@
 - Run this command on your PowerShell: `aws configure set s3.addressing_style path --profile landslide`
 
 ## Step 4. Test the connection
-- Run this command on your PowerShell: `aws s3 ls s3://vast01-ornl-or.vast01.ornl.gov --profile landslide`
+- Run this command on your PowerShell: `aws s3 ls s3://landslideldrd --profile landslide --no-verify-ssl`
