@@ -26,3 +26,6 @@
 ## Step 3. Set your S3 endpoint
 - Run this command on your PowerShell: `aws configure set endpoint_url https://vast01-ornl-or.vast01.ornl.gov --profile landslide`
 - Run this command on your PowerShell: `aws configure set s3.addressing_style path --profile landslide`
+
+## Step 4. Test the connection
+- Run this command on your PowerShell: `aws s3 ls s3://vast01-ornl-or.vast01.ornl.gov --profile landslide`
