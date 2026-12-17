@@ -1,4 +1,4 @@
-# AWS-S3
+# AWS-S3 (Windows)
 
 ## Step 1. Install official AWS CLI v2 MSI
 - Open your PowerShell
