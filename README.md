@@ -1,6 +1,6 @@
 # AWS-S3
 
-Step 1. Install official AWS CLI v2 MSI
+##Step 1. Install official AWS CLI v2 MSI
 - Open your PowerShell
 - Download installation AWS wizard (copy and paste the following command in your PowerShell): 
 `Invoke-WebRequest -Uri "https://awscli.amazonaws.com/AWSCLIV2.msi" -OutFile "$env:TEMP\AWSCLIV2.msi"`
@@ -14,5 +14,5 @@ Step 1. Install official AWS CLI v2 MSI
 - Run aws --version to verify
 	- you would see "aws-cli/2.44.2 Python/3.14.10 Windows/11 exe/AMD64"
 	
-Step 2. Save your access key & secret key
+##Step 2. Save your access key & secret key
 1) 
