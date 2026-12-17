@@ -17,8 +17,8 @@
 ## Step 2. Save your access key & secret key
 - Run this command on your PowerShell: `aws configure --profile landslide`
 - You will be prompted to provide
-	- AWS Access Key ID
-	- AWS Secret Access Key
+	- AWS Access Key ID: see Matt's email
+	- AWS Secret Access Key: see Matt's email
  	- Default region name: us-east-1
  	- Default region name: json
  	- Configure AWS skills and the AWS MCP server for your AI coding agent(s)? n
